@@ -1,3 +1,5 @@
+package dominio.modelo
+
 trait Construccion {
 
   val cantidadDiasConstruccion: Int

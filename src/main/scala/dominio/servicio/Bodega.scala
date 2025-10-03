@@ -1,3 +1,7 @@
+package dominio.servicio
+
+import dominio.modelo._
+
 case class Bodega(materiales: List[Material] = List(Cemento(0), Grava(0), Arena(0), Madera(0), Adobe(0))) {
 
   def inicializarMateriales(): List[Material] = {

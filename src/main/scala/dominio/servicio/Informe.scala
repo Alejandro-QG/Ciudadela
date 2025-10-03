@@ -1,8 +1,13 @@
+package dominio.servicio
+
+import dominio.modelo.{EnProgreso, Finalizado, OrdenConstruccion, Pendiente}
+
 import java.io.{BufferedWriter, FileWriter}
+import scala.concurrent.{ExecutionContext, Future}
 
 case class Informe() {
 
-  def generarInforme(ordenes: List[OrdenConstruccion]): Unit = {
+  def generarInforme(ordenes: List[OrdenConstruccion])(implicit ec: ExecutionContext): Future[Unit] = Future {
     val archivo = new BufferedWriter(new FileWriter("informe.txt"))
     escribirPendientes(archivo, ordenes)
     escribirFinalizadasAgrupadas(archivo, ordenes)
@@ -33,7 +38,7 @@ case class Informe() {
       agrupadas.foreach { case (tipo, lista) =>
         archivo.write(s"$tipo:\n")
         lista.foreach { orden =>
-          archivo.write(s"  - Coordenada: ${orden.coordenada} (Inicio: ${orden.fechaConstruccion.fechaInicio}, Fin: ${orden.fechaConstruccion.fechaFin})\n")
+          archivo.write(s"  - Coordenadas: ${orden.coordenada} (Inicio: ${orden.fechaConstruccion.fechaInicio}, Fin: ${orden.fechaConstruccion.fechaFin})\n")
         }
       }
     }

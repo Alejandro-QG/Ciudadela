@@ -1,3 +1,5 @@
+package dominio.modelo
+
 trait EstadoConstruccion
 
 case class Pendiente() extends EstadoConstruccion

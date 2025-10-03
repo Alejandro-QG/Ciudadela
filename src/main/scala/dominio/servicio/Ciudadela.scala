@@ -1,3 +1,9 @@
+package dominio.servicio
+
+import dominio.modelo._
+
+import scala.concurrent.ExecutionContext.Implicits.global
+
 object Ciudadela {
 
   def iniciar(): Unit = {

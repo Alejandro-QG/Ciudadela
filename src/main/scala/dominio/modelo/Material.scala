@@ -1,3 +1,5 @@
+package dominio.modelo
+
 trait Material {
   def cantidad: Int
 

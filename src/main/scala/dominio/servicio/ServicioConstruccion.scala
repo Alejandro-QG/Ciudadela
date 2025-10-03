@@ -1,3 +1,7 @@
+package dominio.servicio
+
+import dominio.modelo.{CanchaFutbol, Casa, Construccion, Coordenada, Edificio, EnProgreso, FechaConstruccion, Gimnasio, Lago, Material, OrdenConstruccion, Pendiente}
+
 object ServicioConstruccion {
   def agregarConstruccion(materiales: List[Material], ordenes: List[OrdenConstruccion]): (List[Material], List[OrdenConstruccion]) = {
     println("Ingrese el tipo de construcción:\n1. Casa\n2. Lago\n3. Cancha de Fútbol\n4. Edificio\n5. Gimnasio")

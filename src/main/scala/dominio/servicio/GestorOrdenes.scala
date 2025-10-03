@@ -1,3 +1,7 @@
+package dominio.servicio
+
+import dominio.modelo.{EnProgreso, Finalizado, OrdenConstruccion, Pendiente}
+
 case class GestorOrdenes(ordenes: List[OrdenConstruccion] = List()) {
 
   def agregarOrden(nuevaOrden: OrdenConstruccion): List[OrdenConstruccion] = {

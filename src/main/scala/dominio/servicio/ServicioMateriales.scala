@@ -1,3 +1,7 @@
+package dominio.servicio
+
+import dominio.modelo.{Adobe, Arena, Cemento, Grava, Madera, Material}
+
 object ServicioMateriales {
   def agregarMateriales(materiales: List[Material]): List[Material] = {
     println("Ingrese el tipo de material a agregar:\n1. Cemento\n2. Grava\n3. Arena\n4. Madera\n5. Adobe")
